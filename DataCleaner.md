@@ -3,7 +3,12 @@
 ![](https://user-images.githubusercontent.com/4312244/64904724-360dec80-d6ce-11e9-9479-f7f6153d35c4.png)
 
 
-Sometimes `the number of Sessiles` is explained with words in the original dataset. We have replaced them with quantitative alternatives as below:
+***
+
+Sometimes `the number of Sessiles` is explained with words in the original dataset. We have replaced them with quantitative alternatives. ### [Quantification Of Number Of Sessiles](https://github.com/salman-/Colonoscopy/blob/master/Code/DataCleaner/QuantificationOfNumberOfSessiles.py)
+
+ The below table explains the quantitative and qualitative alternatives :
+
 
 
 | __Qualtivative value__ | __Quantivative value__ |
