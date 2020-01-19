@@ -26,10 +26,15 @@ Sometimes `the number of Sessiles` is explained with words in the original datas
 ![](https://user-images.githubusercontent.com/4312244/72676520-4c6bf080-3a92-11ea-8f5b-1f3bf0cf75d8.png)
 
 
-# Final structure of Patient Status
+# Size based structure of Patient Status
 
 ![](https://user-images.githubusercontent.com/4312244/72676542-863cf700-3a92-11ea-92aa-d0621f3ff317.png)
 
+# Final structure of dataset
+
+By running the `Main.py` on the `State Transition` it gives the below structure
+
+![](https://user-images.githubusercontent.com/4312244/72677125-3f9ecb00-3a99-11ea-9d08-0a61cd45504b.png)
 
 # The different parts of colon
 
