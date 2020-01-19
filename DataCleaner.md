@@ -4,8 +4,9 @@
 
 
 ***
+### [Quantification Of Number Of Sessiles](https://github.com/salman-/Colonoscopy/blob/master/Code/DataCleaner/QuantificationOfNumberOfSessiles.py)
 
-Sometimes `the number of Sessiles` is explained with words in the original dataset. We have replaced them with quantitative alternatives. ### [Quantification Of Number Of Sessiles](https://github.com/salman-/Colonoscopy/blob/master/Code/DataCleaner/QuantificationOfNumberOfSessiles.py)
+Sometimes `the number of Sessiles` is explained with words in the original dataset. We have replaced them with quantitative alternatives. 
 
  The below table explains the quantitative and qualitative alternatives :
 
