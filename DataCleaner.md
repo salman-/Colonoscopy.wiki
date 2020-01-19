@@ -35,9 +35,11 @@ The `polyp based dataset` can be divided into a few smaller *data entities*. We 
 
 ### [Merging the needed entities ](https://github.com/salman-/Colonoscopy/blob/master/Code/DataCleaner/dataMerger.py)
 
-After breaking each row into different data entity, we `join` some of the needed entities and skip the rest. For instance, we do not need the `Therapy` and `Symptoms`, thus we do not join these two elements.
+After breaking each row into different data entity, we `join` some of the needed entities and skip the rest. For instance, we do not need the `Therapy` and `Symptoms`, thus we do not join these two elements. The output of this function is  `Merged.csv` file which is stored in the `DataCleaner/datasets/Final DT`
 
 # Size based structure of Patient Status
+
+
 
 ![](https://user-images.githubusercontent.com/4312244/72676542-863cf700-3a92-11ea-92aa-d0621f3ff317.png)
 
