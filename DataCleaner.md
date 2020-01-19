@@ -33,8 +33,9 @@ The `polyp based dataset` can be divided into a few smaller *data entities*. We 
 
 # Polyp based dataset
 
-![](https://user-images.githubusercontent.com/4312244/72676520-4c6bf080-3a92-11ea-8f5b-1f3bf0cf75d8.png)
+### [Merging the needed entities ](https://github.com/salman-/Colonoscopy/blob/master/Code/DataCleaner/dataMerger.py)
 
+After breaking each row into different data entity, we `join` some of the needed entities and skip the rest. For instance, we do not need the `Therapy` and `Symptoms`, thus we do not join these two elements.
 
 # Size based structure of Patient Status
 
