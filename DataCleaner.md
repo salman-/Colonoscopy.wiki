@@ -25,7 +25,8 @@ Sometimes `the number of Sessiles` is explained with words in the original datas
 # Dataset schema
 
 ###[Data entities](https://github.com/salman-/Colonoscopy/blob/master/Code/DataCleaner/dataSeperator.py)
-The polyp based dataset can be divided into a few smaller data entities. We tried to seperate each entity from the others, but at the same time keeping them connected using `primary and Foreign key` concepts in database.
+
+The `polyp based dataset` can be divided into a few smaller *data entities*. We tried to separate each entity from the others, but at the same time keeping them connected using `primary and Foreign key` concepts in database.
 
 ![dataset schema](https://user-images.githubusercontent.com/4312244/72676500-1f1f4280-3a92-11ea-8973-681bc54a2feb.png)
 
