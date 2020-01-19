@@ -1,0 +1,47 @@
+# Original Dataset Structure
+
+![](https://user-images.githubusercontent.com/4312244/64904724-360dec80-d6ce-11e9-9479-f7f6153d35c4.png)
+
+
+Sometimes `the number of Sessiles` is explained with words in the original dataset. We have replaced them with quantitative alternatives as below:
+
+
+| __Qualtivative value__ | __Quantivative value__ |
+|-------------|------------|
+| Few | 2   |
+|  probable   | 1 |
+|  Multiple   | 3 |
+|  Several   | 3 |
+|  many   | 4 |
+ 
+
+
+# Dataset schema
+
+![dataset schema](https://user-images.githubusercontent.com/4312244/72676500-1f1f4280-3a92-11ea-8973-681bc54a2feb.png)
+
+
+# Polyp based dataset
+
+![](https://user-images.githubusercontent.com/4312244/72676520-4c6bf080-3a92-11ea-8f5b-1f3bf0cf75d8.png)
+
+
+# Final structure of Patient Status
+
+![](https://user-images.githubusercontent.com/4312244/72676542-863cf700-3a92-11ea-92aa-d0621f3ff317.png)
+
+
+# The different parts of colon
+
+![](https://user-images.githubusercontent.com/4312244/72676557-a371c580-3a92-11ea-8cc4-0587e61de60f.png)
+
+#### We can categorize the 13 different location of the colon into 2 main categories:
+
+1. **Right**
+
+cecum, ascending colon,ileocecal valve,hepatic flexure,transverse colon,splenic flexure,appendix
+
+2. **Left**
+
+descending colon,sigmoid colon,rectum,rectosigmoid
+
