@@ -4,6 +4,8 @@
 
 We received data sets with different formats. Our code (cleaning step) works based on the very first cleaning data set we received. This means we use the "combined" sheet of the datasets we received. We have Ann Arbor and Detroit in this format. But for other datasets received (Indianapolis till now) we have to convert the format manually to the format we are working with.
 
+![Folder structure](https://user-images.githubusercontent.com/47282968/82953299-2094d600-9f70-11ea-9dd4-c3213a918fa5.png)
+
 **Data set Folder structure**
 
 * Original DT: contains original DT with compatible format with our code 
