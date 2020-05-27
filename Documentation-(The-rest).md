@@ -10,11 +10,25 @@ To obtain the emission matrix we need to have colonoscopy sensitivity which for 
 ****
 [**Patient History Sate == History Matrix**](https://github.com/salman-/Colonoscopy/tree/master/Code/Patient_History_State)
 
+In history matrix we don't care about the year in which the colonoscopy is conducted, and we consider the first colonoscopy for each patient as _time0_ then we go to _time1_ which means next time step (6 month or more) if the patient had gone under colonoscopy we would fill out the _time1_ colonoscopy result if not we leave the cell empty 
+
+Example:
+patient 1 had colonoscopy in years 2010,2012,2015, so his history matrix would be as follows:
+
+![History Matrix](https://user-images.githubusercontent.com/47282968/83055710-d5370200-a019-11ea-8075-c8b0872c91ae.png)
+
 Creates two files:
 1. The history matrix (= colonoscopy sequence)
 2. History matrix for patients with more than 1 colonoscopy
 
 * Input: Aggregated Cleaned_DT
 * Output: History matrix, and History matrix for patients with more than 1 colnosocpy
+
+****
+
+
+[**Natural Polyp Grwth**](https://github.com/salman-/Colonoscopy/tree/master/Code/PolypNaturalGrowth)
+
+In natural polyp growth we deduct the first observation of each 
 
 
