@@ -37,6 +37,18 @@ In addition at this step we consider patients with "Adenocarcinoma" pathology re
 
 We also can add a criterion in this step, and patients with more than a certain number of polyps (for example 7) can be considered with a specific state (6_6_6) 
 
+The result of this part is as follow:
+![Final cleand_DT](https://user-images.githubusercontent.com/47282968/82981086-b6505580-9fb0-11ea-8015-307bd4a52740.png)
+
+****
+
+[**Restructure Location**](https://github.com/salman-/Colonoscopy/blob/master/Code/DataCleaner/RestructureLocation.py)
+
+
+
+
+
+
 ****
 [**Polyp size cleaner** ](https://github.com/salman-/Colonoscopy/blob/master/Code/DataCleaner/PolypSizeCleaner.py)
 
