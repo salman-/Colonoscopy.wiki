@@ -1,12 +1,17 @@
-# **Data cleaner**
 
-**Data sets Format**
+[# **Data Cleaner**](https://github.com/salman-/Colonoscopy/tree/master/Code/DataCleaner)
 
-We received data sets with different formats. Our code (cleaning step) works based on the very first cleaning data set we received. This means we use the "combined" sheet of the datasets we received. We have Ann Arbor and Detroit in this format. But for other datasets received (Indianapolis till now) we have to convert the format manually to the format we are working with.
+![Data cleaner](https://user-images.githubusercontent.com/47282968/82979712-5d32f280-9fad-11ea-846d-0bf1dc16bfa7.png)
 
-![Folder structure](https://user-images.githubusercontent.com/47282968/82953299-2094d600-9f70-11ea-9dd4-c3213a918fa5.png)
+****
+[**Data set Folder structure** ](https://github.com/salman-/Colonoscopy/tree/master/Code/datasets)
 
-**Data set Folder structure**
+We received data sets with different formats. 
+
+Our cleaning steps work based on the very first cleaning data-set we received. This means we use the "combined" sheet of the datasets we received. We have Ann Arbor and Detroit in this format. But for other datasets received (Indianapolis till now) we have to convert the format manually to the format we are working with.
+
+![Data sets](https://user-images.githubusercontent.com/47282968/82979805-979c8f80-9fad-11ea-9d3a-325a40fed8a1.png)
+
 
 * Original DT: contains original DT with compatible format with our code 
 * Final DT: == Merged DT, each row in this file is elusively for one patient combination of polyps of small, medium and large size are considered with their exact location and being distal/proximal
@@ -15,6 +20,7 @@ We received data sets with different formats. Our code (cleaning step) works bas
 * Final state transition matrix: How many times we had transition from state 0_0_0 to  1_1_1. It looks at the patients with more than one colonoscopy and then counts how many times a patient went from state x to y and finally sums these numbers for all patients. 
 
 
+****
 
 [**Polyp size cleaner** ](https://github.com/salman-/Colonoscopy/blob/master/Code/DataCleaner/PolypSizeCleaner.py)
 
