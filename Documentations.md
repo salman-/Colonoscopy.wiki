@@ -35,6 +35,21 @@ example:
 1-6 mm polyp has average of 3.5 mm witch is considered as small.
 
 
+**Quantification of number of polyps**
+Originally we received data sets with a column named "Number of Sessile" witch includes words such as 
+* few
+* multiple
+* many
+* etc
+
+![Quantification ](https://user-images.githubusercontent.com/47282968/82978688-c6fdcd00-9faa-11ea-9c18-53045259a6e5.png)
+
+This part of the code handles all such wordings and converts them to numbers. 
+The latest version of data-sets we received this issue is solved but there is another observation as 3+ which is replacement of all those wordings. In current version of our code, we count the 3,4,5,... observed in that column and get the distribution and then we replace the 3+ based on these probabilities
+
+   
+
+
 ## **Polyp Frequency**
 **Polyp-size frequency** 
 To count the polyp-size frequency, (how many times each polyp_size has been observed) we don't consider the state 0_0_0 (manually done, there is no code for removing 0_0_0 state, but the other steps there is code).
