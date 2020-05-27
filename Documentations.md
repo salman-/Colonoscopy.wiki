@@ -18,9 +18,16 @@ Our cleaning steps work based on the very first cleaning data-set we received. T
 * Capsules: breaks each patient 6 capsules to 6 rows
 * Emission Matrix: information matrix, example probability of observing state "2_2_2" given the state is "3_2_2"
 * Final state transition matrix: How many times we had transition from state 0_0_0 to  1_1_1. It looks at the patients with more than one colonoscopy and then counts how many times a patient went from state x to y and finally sums these numbers for all patients. 
+* Polyps: separates data-sets in which each only consists of small, medium, or large polyps over the first cleaning step
 
 
 ****
+[**Polyp Extractor**](https://github.com/salman-/Colonoscopy/blob/master/Code/DataCleaner/PolypExtractor.py)
+
+This files breaks each patient's capsules. So if a patient has 6 capsules with this part of code there will be 6 rows created each having the information of one capsule. Later information of these rows(capsules) combines and for each patient we will have one specific row. This step is for ease of computation and used in the cleaning process. 
+
+
+
 
 [**Polyp size cleaner** ](https://github.com/salman-/Colonoscopy/blob/master/Code/DataCleaner/PolypSizeCleaner.py)
 
@@ -38,14 +45,14 @@ when the polyp size includes two different sizes, for example
 * 2-22 mm
 then we take average of the size and we consider the average as the size 
 example: 
-1-6 mm polyp has average of 3.5 mm witch is considered as small.
+1-6 mm polyp has average of 3.5 mm which is considered as small.
 
 
 
 [**Quantification of number of polyps**](https://github.com/salman-/Colonoscopy/blob/master/Code/DataCleaner/QuantificationOfNumberOfSessiles.py)
 
 
-Originally we received data sets with a column named "Number of Sessile" witch includes words such as 
+Originally we received data sets with a column named "Number of Sessile" which includes words such as 
 * few
 * multiple
 * many
