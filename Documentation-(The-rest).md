@@ -29,6 +29,12 @@ Creates two files:
 
 [**Natural Polyp Grwth**](https://github.com/salman-/Colonoscopy/tree/master/Code/PolypNaturalGrowth)
 
-In natural polyp growth we deduct the first observation of each 
+In natural polyp growth we get two files as input:
+* Input 1: state sequence simulated (real state)
+* Input 2: History matrix for patients with more than 1 colonoscopy (observed states)
+
+The ou
+
+
 
 
