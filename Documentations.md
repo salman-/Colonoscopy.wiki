@@ -25,10 +25,19 @@ Our cleaning steps work based on the very first cleaning data-set we received. T
 [**Polyp Extractor**](https://github.com/salman-/Colonoscopy/blob/master/Code/DataCleaner/PolypExtractor.py)
 
 This files breaks each patient's capsules. So if a patient has 6 capsules with this part of code there will be 6 rows created each having the information of one capsule. Later information of these rows(capsules) combines and for each patient we will have one specific row. This step is for ease of computation and used in the cleaning process. 
+****
 
 
 
+[**Reduced state method 1** ](https://github.com/salman-/Colonoscopy/blob/master/Code/DataCleaner/ReduceStatesMethod1.py)
 
+This part creates the cleaned-DT which means it gets the merged_DT and gives out the Final_DT. Final_DT is the file with the final state of patients. The result is such that, each row represent a unique colonoscopy and this colonoscopy is represented as a state (small_medium_large). At this aggregation is not done on colonoscopies with less than 6 month.
+
+In addition at this step we consider patients with "Adenocarcinoma" pathology result as patients with cancer. We call cancer state as 9_9_9. 
+
+We also can add a criterion in this step, and patients with more than a certain number of polyps (for example 7) can be considered with a specific state (6_6_6) 
+
+****
 [**Polyp size cleaner** ](https://github.com/salman-/Colonoscopy/blob/master/Code/DataCleaner/PolypSizeCleaner.py)
 
 
