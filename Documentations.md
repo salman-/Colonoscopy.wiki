@@ -16,8 +16,8 @@ We received data sets with different formats. Our code (cleaning step) works bas
 
 
 
+[**Polyp size cleaner** ](https://github.com/salman-/Colonoscopy/blob/master/Code/DataCleaner/PolypSizeCleaner.py)
 
-**Size of polyps**
 
 cleaning the data set we consider the following criteria 
 * We consider the [0-5] millimetre polyps as small
@@ -35,7 +35,10 @@ example:
 1-6 mm polyp has average of 3.5 mm witch is considered as small.
 
 
-**Quantification of number of polyps**
+
+[**Quantification of number of polyps**](https://github.com/salman-/Colonoscopy/blob/master/Code/DataCleaner/QuantificationOfNumberOfSessiles.py)
+
+
 Originally we received data sets with a column named "Number of Sessile" witch includes words such as 
 * few
 * multiple
